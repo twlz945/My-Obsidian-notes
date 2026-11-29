@@ -14,6 +14,7 @@ related:
   - "[[Obsidian 快捷键]]"
   - "[[Git入门文档]]"
   - "[[Markdown语法]]"
+  - "[[Windows 批处理（.bat）完全指南]]"
 ---
 
 # Vim 入门文档
