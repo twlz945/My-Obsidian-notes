@@ -69,7 +69,7 @@
       "environmentVariables": "",
       "modelAliases": {},
       "preferredThinkingByModel": {
-        "deepseek/deepseek-flash": "low"
+        "deepseek/deepseek-flash": "high"
       },
       "thinkingOptionsByModel": {
         "deepseek/deepseek-flash": [
@@ -118,10 +118,13 @@
     }
   },
   "settingsProvider": "claude",
-  "lastSelectedChatModel": null,
+  "lastSelectedChatModel": {
+    "providerId": "opencode",
+    "model": "opencode:deepseek/deepseek-flash"
+  },
   "savedProviderModel": {},
   "savedProviderEffort": {
-    "opencode": "low"
+    "opencode": "high"
   },
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {
