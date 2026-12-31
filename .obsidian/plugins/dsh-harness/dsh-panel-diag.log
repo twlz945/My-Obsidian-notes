@@ -1,0 +1,12 @@
+2026-12-11T05:07:48.925Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
+2026-12-11T07:06:56.852Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
+2026-12-11T07:08:56.789Z renderFrame endpoint=http://127.0.0.1:3080 token=…3Gg&ob=1 ob=true size=300x776 fullRefreshes=0
+2026-12-11T07:09:02.818Z setDraft 可用：已撤掉自动填充的焦点门控（框选即出现）
+2026-12-11T07:09:15.038Z setDraft 可用：已撤掉自动填充的焦点门控（框选即出现）
+2026-12-11T07:13:10.874Z renderFrame endpoint=http://127.0.0.1:3080 token=…3Gg&ob=1 ob=true size=1043x744 fullRefreshes=0
+2026-12-11T07:13:17.411Z renderFrame endpoint=http://127.0.0.1:3080 token=…3Gg&ob=1 ob=true size=1043x744 fullRefreshes=0
+2026-12-11T07:13:52.070Z renderFrame endpoint=http://127.0.0.1:3080 token=…3Gg&ob=1 ob=true size=1043x744 fullRefreshes=0
+2026-12-11T09:10:49.835Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
+2026-12-15T14:05:10.730Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
+2026-12-19T13:01:46.245Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
+2026-12-25T09:56:22.967Z service: endpoint=http://127.0.0.1:3080 cmd=dsh web --port {port} --no-open
